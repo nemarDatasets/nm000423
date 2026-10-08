@@ -1,0 +1,133 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jesús Pardo-Valencia": {
+      "orcid": "0009-0008-2240-1506",
+      "affiliations": [
+        {
+          "name": "HM CINAC (Centro Integral de Neurociencias Abarca Campal), Hospital Universitario HM Puerta del Sur, HM Hospitales, Madrid, Spain"
+        }
+      ]
+    },
+    "Carla Fernández-García": {
+      "orcid": "0000-0002-0465-1287",
+      "affiliations": [
+        {
+          "name": "HM CINAC (Centro Integral de Neurociencias Abarca Campal), Hospital Universitario HM Puerta del Sur, HM Hospitales, Madrid, Spain"
+        }
+      ]
+    },
+    "Fernando Alonso-Frech": {
+      "orcid": "0000-0002-9418-006X",
+      "affiliations": [
+        {
+          "name": "HM CINAC (Centro Integral de Neurociencias Abarca Campal), Hospital Universitario HM Puerta del Sur, HM Hospitales, Madrid, Spain"
+        }
+      ]
+    },
+    "Guglielmo Foffani": {
+      "orcid": "0000-0001-7289-6668",
+      "affiliations": [
+        {
+          "name": "HM CINAC (Centro Integral de Neurociencias Abarca Campal), Hospital Universitario HM Puerta del Sur, HM Hospitales, Madrid, Spain"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10078352",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1113/JP284768",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000423",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000423",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "la Caixa Foundation",
+      "award_number": "LCF/PR/HR20/52400012"
+    },
+    {
+      "funder_name": "Comunidad de Madrid",
+      "award_number": "PEJ-2018-AI/BMD-11787"
+    },
+    {
+      "funder_name": "Ministerio de Ciencia e Innovación (MCIN)",
+      "award_number": "PID2021-128623OB-I00"
+    },
+    {
+      "funder_name": "The Michael J. Fox Foundation",
+      "award_number": "9205"
+    }
+  ],
+  "title": "Resting subthalamic local field potentials in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "547 MB (99 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk",
+    ".zip"
+  ],
+  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa medication. The dataset provides one signal per STN and was used to separate oscillatory from non-oscillatory beta activity. It supports analyses of how medication affects beta oscillations and how they relate to motor progression of the disease.",
+  "methods_description": "STN local field potentials were recorded at rest in parkinsonian patients in the off and on medication states, with sampling rates of 5000-10417 Hz depending on the patient. Signals are labelled as the more or less affected STN. The original MATLAB vectors were repackaged into BrainVision float32 format with values unchanged.",
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
+  "source_hash": "cf666ba2932af564e03e9639c5bcbba87191bd90f02365c6f4aa6656e980de01"
+}
