@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+MASTN	DBS	n/a	n/a	n/a	5000.0	n/a	STN	good	n/a	LFP of the more affected STN (one vector per STN in the release; units not stated)

@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No electrode coordinates or contact numbers are released; one signal per subthalamic nucleus (more/less affected side, per the release README). x, y, z = n/a."
+}

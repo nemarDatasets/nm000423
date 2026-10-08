@@ -1,0 +1,44 @@
+# Resting subthalamic LFP in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)
+
+Subthalamic nucleus (STN) local field potentials recorded at rest from 21 patients with Parkinson's disease
+used in "Oscillatory vs. non-oscillatory subthalamic beta
+activity in Parkinson's disease" (J Physiol 2024). One signal per STN.
+
+Abstract (article): We recorded, modelled and analysed subthalamic local field potentials in parkinsonian patients at
+rest while off or on medication. [...] oscillatory beta activity is reduced in patients on vs. off medication, with
+moderate evidence for absence of modulation of the non-oscillatory component. [...] the oscillatory component of beta
+activity correlated with the rate of motor progression of the disease.
+
+## Source
+- Zenodo: Jesús Pardo-Valencia, Carla Fernández-García, Fernando Alonso-Frech, Guglielmo Foffani. Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset].
+  doi:10.5281/zenodo.10078352 (2023-11-07). License CC-BY-4.0.
+- Article: J Physiol (2024), doi:10.1113/JP284768.
+- Files were downloaded from Zenodo on Voyager and matched the Zenodo md5 checksums. The complete release
+  (dataset_1.zip, dataset_2.zip, README.txt) is in `sourcedata/zenodo-10078352/` unchanged.
+
+## Organisation
+- `ses-dataset1`: release dataset 1 (all patients, OFF medication). `ses-dataset2`: release dataset 2 (off-on medication
+  protocol). Release README: "P10_2_OFF_MASTN.mat corresponds to the more affected subthalamic nucleus of patient 10 in the
+  dataset 2 (off-on medication) during the off-medication condition." Patient numbers are taken to be the same patients in
+  both datasets (the README gives one sampling-rate table for patients 1-21).
+- `acq-medoff` / `acq-medon`: medication state from the file name. `task-rest`: recordings at rest (article).
+- Channels `MASTN` / `LASTN` = more / less affected STN. When both STNs of a patient/dataset/medication have the same
+  number of samples they are written as one 2-channel recording; otherwise one run per STN.
+- 49 recordings, 34 subject-sessions, 1.96 h in total. Sampling rates 5000-10417 Hz per patient (README).
+- Values: the release float32 vectors unchanged. Units, reference montage (monopolar/bipolar contacts) and hardware
+  filters are not stated in the release, so `units` = n/a and `iEEGReference` = n/a.
+- Dataset-2 OFF files that are bit-identical to the patient's dataset-1 OFF files are the same recording and are not
+  written twice (only in `ses-dataset1`; the release zips with both copies are in sourcedata): P20_2_OFF (MASTN identical to P20_1_OFF); P21_2_OFF (MASTN identical to P21_1_OFF); P1_2_OFF (LA+MASTN identical to P1_1_OFF); P2_2_OFF (LA+MASTN identical to P2_1_OFF); P4_2_OFF (MASTN identical to P4_1_OFF); P13_2_OFF (MASTN identical to P13_1_OFF); P15_2_OFF (MASTN identical to P15_1_OFF).
+  Identical per-STN signals found: P17_OFF_MASTN, P20_OFF_MASTN, P21_OFF_MASTN, P1_OFF_LASTN, P1_OFF_MASTN, P2_OFF_LASTN, P2_OFF_MASTN, P4_OFF_MASTN, P9_OFF_LASTN, P11_OFF_MASTN, P12_OFF_LASTN, P13_OFF_MASTN, P15_OFF_MASTN.
+
+## Localisation
+No coordinates or contact numbers are released. `electrodes.tsv` has one entry per STN with x, y, z = n/a and the side
+label (more/less affected) from the release README. The hemisphere of the more affected STN is not given per patient.
+
+## Participants
+Age, sex and clinical scores are not in the Zenodo release (the README refers to the article).
+
+## Privacy
+The release holds patient numbers and signals only. The MAT-file headers carry the 2023 export timestamps (not
+recording dates). No names, dates of recording or hospital identifiers were found (string scan of every .mat:
+75 flagged strings).

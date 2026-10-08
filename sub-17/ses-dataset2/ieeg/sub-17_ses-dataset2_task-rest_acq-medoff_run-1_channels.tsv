@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LASTN	DBS	n/a	n/a	n/a	10417.0	n/a	STN	good	n/a	LFP of the less affected STN (one vector per STN in the release; units not stated)

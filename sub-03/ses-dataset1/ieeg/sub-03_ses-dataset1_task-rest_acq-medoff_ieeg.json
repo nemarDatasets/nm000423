@@ -1,0 +1,22 @@
+{
+  "TaskName": "rest",
+  "TaskDescription": "Resting-state recording of subthalamic local field potentials (article; patients at rest).",
+  "Instructions": "n/a",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "iEEGReference": "n/a (not stated in the Zenodo release)",
+  "iEEGPlacementScheme": "Subthalamic nucleus (STN), DBS leads; MASTN = more affected STN, LASTN = less affected STN (release README)",
+  "ElectricalStimulation": false,
+  "Manufacturer": "n/a",
+  "SamplingFrequency": 5000.0,
+  "RecordingDuration": 200.0,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 1,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

@@ -1,0 +1,1026 @@
+{
+ "recordings": [
+  {
+   "n_samples": 500000,
+   "sfreq": 5000.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 100.0,
+   "sub": "sub-01",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-01_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P1_1_OFF_MASTN.mat",
+    "P1_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 500000,
+   "sfreq": 5000.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 100.0,
+   "sub": "sub-01",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-01_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P1_2_ON_MASTN.mat",
+    "P1_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1000000,
+   "sfreq": 5000.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.0,
+   "sub": "sub-02",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-02_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P2_1_OFF_MASTN.mat",
+    "P2_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1000000,
+   "sfreq": 5000.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.0,
+   "sub": "sub-02",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-02_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P2_2_ON_MASTN.mat",
+    "P2_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1000000,
+   "sfreq": 5000.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.0,
+   "sub": "sub-03",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-03_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P3_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 390002,
+   "sfreq": 5000.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 78.0004,
+   "sub": "sub-04",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-04_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P4_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 390002,
+   "sfreq": 5000.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 78.0004,
+   "sub": "sub-04",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-04_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P4_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 729167,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 69.99779207065374,
+   "sub": "sub-05",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-05_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P5_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1229169,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 117.99644811366036,
+   "sub": "sub-06",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-06_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P6_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2040820,
+   "sfreq": 10204.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.0019600156801,
+   "sub": "sub-07",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-07_ses-dataset1_task-rest_acq-medoff_run-1",
+   "source": [
+    "P7_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2040816,
+   "sfreq": 10204.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.0015680125441,
+   "sub": "sub-07",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-07_ses-dataset1_task-rest_acq-medoff_run-2",
+   "source": [
+    "P7_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 979167,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 93.99702409522895,
+   "sub": "sub-08",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-08_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P8_1_OFF_MASTN.mat",
+    "P8_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 833333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 79.99740808294135,
+   "sub": "sub-09",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-09_ses-dataset1_task-rest_acq-medoff_run-1",
+   "source": [
+    "P9_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083336,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9938561966017,
+   "sub": "sub-09",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-09_ses-dataset1_task-rest_acq-medoff_run-2",
+   "source": [
+    "P9_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 833333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 79.99740808294135,
+   "sub": "sub-09",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-09_ses-dataset2_task-rest_acq-medoff_run-1",
+   "source": [
+    "P9_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083335,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9937601996736,
+   "sub": "sub-09",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-09_ses-dataset2_task-rest_acq-medoff_run-2",
+   "source": [
+    "P9_2_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 833333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 79.99740808294135,
+   "sub": "sub-09",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-09_ses-dataset2_task-rest_acq-medon_run-1",
+   "source": [
+    "P9_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083336,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9938561966017,
+   "sub": "sub-09",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-09_ses-dataset2_task-rest_acq-medon_run-2",
+   "source": [
+    "P9_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 687500,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 65.99788806758184,
+   "sub": "sub-10",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-10_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P10_1_OFF_MASTN.mat",
+    "P10_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1260417,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 120.99616012287606,
+   "sub": "sub-11",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-11_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P11_1_OFF_MASTN.mat",
+    "P11_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1260417,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 120.99616012287606,
+   "sub": "sub-11",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-11_ses-dataset2_task-rest_acq-medoff",
+   "source": [
+    "P11_2_OFF_MASTN.mat",
+    "P11_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1260417,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 120.99616012287606,
+   "sub": "sub-11",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-11_ses-dataset2_task-rest_acq-medon_run-1",
+   "source": [
+    "P11_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1260419,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 120.99635211673227,
+   "sub": "sub-11",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-11_ses-dataset2_task-rest_acq-medon_run-2",
+   "source": [
+    "P11_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1770833,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 169.9945281750984,
+   "sub": "sub-12",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-12_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P12_1_OFF_MASTN.mat",
+    "P12_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1770833,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 169.9945281750984,
+   "sub": "sub-12",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-12_ses-dataset2_task-rest_acq-medoff",
+   "source": [
+    "P12_2_OFF_MASTN.mat",
+    "P12_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1770833,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 169.9945281750984,
+   "sub": "sub-12",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-12_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P12_2_ON_MASTN.mat",
+    "P12_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1250000,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 119.99616012287606,
+   "sub": "sub-13",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-13_ses-dataset1_task-rest_acq-medoff_run-1",
+   "source": [
+    "P13_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-13",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-13_ses-dataset1_task-rest_acq-medoff_run-2",
+   "source": [
+    "P13_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-13",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-13_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P13_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083335,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9937601996736,
+   "sub": "sub-14",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-14_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P14_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1041667,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 99.99683210137276,
+   "sub": "sub-15",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-15_ses-dataset1_task-rest_acq-medoff_run-1",
+   "source": [
+    "P15_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-15",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-15_ses-dataset1_task-rest_acq-medoff_run-2",
+   "source": [
+    "P15_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-15",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-15_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P15_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1145833,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 109.99644811366036,
+   "sub": "sub-16",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-16_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P16_1_OFF_MASTN.mat",
+    "P16_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 625000,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 59.99808006143803,
+   "sub": "sub-16",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-16_ses-dataset2_task-rest_acq-medoff",
+   "source": [
+    "P16_2_OFF_MASTN.mat",
+    "P16_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 625000,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 59.99808006143803,
+   "sub": "sub-16",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-16_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P16_2_ON_MASTN.mat",
+    "P16_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1979167,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 189.9939521935298,
+   "sub": "sub-17",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-17_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P17_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1979166,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 189.9938561966017,
+   "sub": "sub-17",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-17_ses-dataset2_task-rest_acq-medoff_run-1",
+   "source": [
+    "P17_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1979167,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 189.9939521935298,
+   "sub": "sub-17",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-17_ses-dataset2_task-rest_acq-medoff_run-2",
+   "source": [
+    "P17_2_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1979168,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 189.9940481904579,
+   "sub": "sub-17",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-17_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P17_2_ON_MASTN.mat",
+    "P17_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1666667,
+   "sfreq": 8333.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 200.00804032161287,
+   "sub": "sub-18",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-18_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P18_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1041670,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 99.99712009215705,
+   "sub": "sub-19",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "LASTN"
+   ],
+   "stem": "sub-19_ses-dataset1_task-rest_acq-medoff_run-1",
+   "source": [
+    "P19_1_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 1041667,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 99.99683210137276,
+   "sub": "sub-19",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-19_ses-dataset1_task-rest_acq-medoff_run-2",
+   "source": [
+    "P19_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-19",
+   "ses": "ses-dataset2",
+   "med": "OFF",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-19_ses-dataset2_task-rest_acq-medoff",
+   "source": [
+    "P19_2_OFF_MASTN.mat",
+    "P19_2_OFF_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 2083333,
+   "sfreq": 10417.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 199.9935682058174,
+   "sub": "sub-19",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN",
+    "LASTN"
+   ],
+   "stem": "sub-19_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P19_2_ON_MASTN.mat",
+    "P19_2_ON_LASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 900000,
+   "sfreq": 5000.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 180.0,
+   "sub": "sub-20",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-20_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P20_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 900002,
+   "sfreq": 5000.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 180.0004,
+   "sub": "sub-20",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-20_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P20_2_ON_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 781250,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 74.99760007679754,
+   "sub": "sub-21",
+   "ses": "ses-dataset1",
+   "med": "OFF",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-21_ses-dataset1_task-rest_acq-medoff",
+   "source": [
+    "P21_1_OFF_MASTN.mat"
+   ]
+  },
+  {
+   "n_samples": 781253,
+   "sfreq": 10417.0,
+   "n_channels": 1,
+   "float32_max_abs_err": 0.0,
+   "roundtrip_ok": true,
+   "duration_s": 74.99788806758184,
+   "sub": "sub-21",
+   "ses": "ses-dataset2",
+   "med": "ON",
+   "channels": [
+    "MASTN"
+   ],
+   "stem": "sub-21_ses-dataset2_task-rest_acq-medon",
+   "source": [
+    "P21_2_ON_MASTN.mat"
+   ]
+  }
+ ],
+ "privacy_flags": [
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:00:12 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:01:11 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:01:39 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:02:02 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:02:26 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:02:51 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:06:43 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:07:09 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:07:52 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:08:16 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:08:54 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:09:18 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:09:52 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:10:44 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:11:29 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:11:54 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:12:24 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:12:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:13:25 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:13:44 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:14:18 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:14:37 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:15:02 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:15:36 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:15:59 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:16:22 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:16:43 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:17:08 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:17:53 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:18:30 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:19:10 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:19:44 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 13:20:13 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:09:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:10:43 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:11:16 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:11:51 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:12:57 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:13:48 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:14:16 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:14:45 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:15:47 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:15:54 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:16:42 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:17:32 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:17:59 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:18:34 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:19:09 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:19:33 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:19:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:20:24 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:20:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:21:27 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:21:52 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:22:16 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:22:40 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:23:03 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:23:25 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:23:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:24:38 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:25:09 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:25:36 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:26:14 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:26:55 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:27:21 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:27:44 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:28:15 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:28:52 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:29:21 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:29:43 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:30:15 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:31:28 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:32:06 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:32:27 2023",
+  "__header__:MATLAB 5.0 MAT-file, Platform: PCWIN64, Created on: Wed Nov  8 15:33:06 2023"
+ ],
+ "identical_ds1_ds2_off": [
+  "P17_OFF_MASTN",
+  "P20_OFF_MASTN",
+  "P21_OFF_MASTN",
+  "P1_OFF_LASTN",
+  "P1_OFF_MASTN",
+  "P2_OFF_LASTN",
+  "P2_OFF_MASTN",
+  "P4_OFF_MASTN",
+  "P9_OFF_LASTN",
+  "P11_OFF_MASTN",
+  "P12_OFF_LASTN",
+  "P13_OFF_MASTN",
+  "P15_OFF_MASTN"
+ ],
+ "skipped_duplicate_ds2_off": [
+  "P20_2_OFF (MASTN identical to P20_1_OFF)",
+  "P21_2_OFF (MASTN identical to P21_1_OFF)",
+  "P1_2_OFF (LA+MASTN identical to P1_1_OFF)",
+  "P2_2_OFF (LA+MASTN identical to P2_1_OFF)",
+  "P4_2_OFF (MASTN identical to P4_1_OFF)",
+  "P13_2_OFF (MASTN identical to P13_1_OFF)",
+  "P15_2_OFF (MASTN identical to P15_1_OFF)"
+ ],
+ "sourcedata_sha256": {
+  "dataset_1.zip": "4718fcd92991e39fc69fd6e6db47f74181f60cc52e0711dea1d5f2a6fdc77547",
+  "dataset_2.zip": "52017b0661446441213dd96fa76003377d0a9cd3c735adc1798ffc942b41d054",
+  "README.txt": "bb9add0ccee8a7453457b14711459f16bcb81399b7fc30343ee0c480a666cc2c"
+ }
+}

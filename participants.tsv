@@ -1,0 +1,22 @@
+participant_id	source_id	age	sex	diagnosis	sampling_frequency_hz
+sub-01	P1	n/a	n/a	Parkinson's disease	5000.0
+sub-02	P2	n/a	n/a	Parkinson's disease	5000.0
+sub-03	P3	n/a	n/a	Parkinson's disease	5000.0
+sub-04	P4	n/a	n/a	Parkinson's disease	5000.0
+sub-05	P5	n/a	n/a	Parkinson's disease	10417.0
+sub-06	P6	n/a	n/a	Parkinson's disease	10417.0
+sub-07	P7	n/a	n/a	Parkinson's disease	10204.0
+sub-08	P8	n/a	n/a	Parkinson's disease	10417.0
+sub-09	P9	n/a	n/a	Parkinson's disease	10417.0
+sub-10	P10	n/a	n/a	Parkinson's disease	10417.0
+sub-11	P11	n/a	n/a	Parkinson's disease	10417.0
+sub-12	P12	n/a	n/a	Parkinson's disease	10417.0
+sub-13	P13	n/a	n/a	Parkinson's disease	10417.0
+sub-14	P14	n/a	n/a	Parkinson's disease	10417.0
+sub-15	P15	n/a	n/a	Parkinson's disease	10417.0
+sub-16	P16	n/a	n/a	Parkinson's disease	10417.0
+sub-17	P17	n/a	n/a	Parkinson's disease	10417.0
+sub-18	P18	n/a	n/a	Parkinson's disease	8333.0
+sub-19	P19	n/a	n/a	Parkinson's disease	10417.0
+sub-20	P20	n/a	n/a	Parkinson's disease	5000.0
+sub-21	P21	n/a	n/a	Parkinson's disease	10417.0

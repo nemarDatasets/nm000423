@@ -1,0 +1,19 @@
+{
+  "source_id": {
+    "Description": "Patient number in the release file names (P<number>)"
+  },
+  "age": {
+    "Description": "Not given in the Zenodo release (see the article)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Not given in the Zenodo release (see the article)"
+  },
+  "diagnosis": {
+    "Description": "Parkinson's disease (release description)"
+  },
+  "sampling_frequency_hz": {
+    "Description": "Sampling rate of the patient's recordings (release README table)",
+    "Units": "Hz"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "Name": "Resting subthalamic local field potentials in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jesús Pardo-Valencia",
+    "Carla Fernández-García",
+    "Fernando Alonso-Frech",
+    "Guglielmo Foffani"
+  ],
+  "Funding": [
+    "la Caixa Foundation LCF/PR/HR20/52400012",
+    "Comunidad de Madrid PEJ-2018-AI/BMD-11787",
+    "Ministerio de Ciencia e Innovación (MCIN) PID2021-128623OB-I00",
+    "The Michael J. Fox Foundation 9205"
+  ],
+  "HowToAcknowledge": "Cite Pardo-Valencia J, Fernández-García C, Alonso-Frech F, Foffani G (2024) Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease. J Physiol, doi:10.1113/JP284768; and the Zenodo dataset doi:10.5281/zenodo.10078352.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1113/JP284768",
+    "https://doi.org/10.5281/zenodo.10078352"
+  ],
+  "Keywords": [
+    "subthalamic nucleus",
+    "local field potential",
+    "beta oscillations",
+    "Parkinson's disease",
+    "levodopa",
+    "deep brain stimulation",
+    "resting state"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.10078352",
+      "URL": "https://zenodo.org/records/10078352",
+      "Version": "Zenodo record 10078352 (published 2023-11-07)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w10_convert_stnbeta.py",
+      "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/."
+    }
+  ]
+}
