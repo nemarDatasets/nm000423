@@ -15,6 +15,9 @@
     "Ministerio de Ciencia e Innovación (MCIN) PID2021-128623OB-I00",
     "The Michael J. Fox Foundation 9205"
   ],
+  "EthicsApprovals": [
+    "All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316)."
+  ],
   "HowToAcknowledge": "Cite Pardo-Valencia J, Fernández-García C, Alonso-Frech F, Foffani G (2024) Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease. J Physiol, doi:10.1113/JP284768; and the Zenodo dataset doi:10.5281/zenodo.10078352.",
   "ReferencesAndLinks": [
     "https://doi.org/10.1113/JP284768",

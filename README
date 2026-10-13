@@ -42,3 +42,7 @@ Age, sex and clinical scores are not in the Zenodo release (the README refers to
 The release holds patient numbers and signals only. The MAT-file headers carry the 2023 export timestamps (not
 recording dates). No names, dates of recording or hospital identifiers were found (string scan of every .mat:
 75 flagged strings).
+
+## Ethics
+
+Human recordings. Ethics approval (verbatim from Pardo-Valencia J, UPM PhD thesis oa.upm.es/88964, p.27, same DBS-STN cohort at Hospital Clínico San Carlos as Zenodo 10078352 and article doi:10.1113/JP284768): "All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316)."
