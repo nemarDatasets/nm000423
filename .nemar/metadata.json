@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting subthalamic local field potentials in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
+  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa, with one signal per STN. The recordings underlie an analysis separating oscillatory from non-oscillatory beta activity. The oscillatory component was reduced by medication and correlated with the rate of motor progression. The data are repackaged from a Zenodo release into BIDS (BrainVision format).",
+  "methods_description": "STN local field potentials were recorded at rest in patients with Parkinson's disease during off- and on-medication conditions, at sampling rates of 5000-10417 Hz depending on the patient. Signals are labelled as more or less affected STN (MASTN/LASTN). Release float32 vectors were repackaged unchanged into BrainVision files.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jesús Pardo-Valencia": {
       "orcid": "0009-0008-2240-1506",
@@ -35,6 +40,35 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "deep brain stimulation"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10078352",
@@ -75,14 +109,11 @@
       "award_number": "9205"
     }
   ],
-  "title": "Resting subthalamic local field potentials in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "547 MB (99 files)"
   ],
@@ -94,40 +125,8 @@
     ".txt",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa medication. The dataset provides one signal per STN and was used to separate oscillatory from non-oscillatory beta activity. It supports analyses of how medication affects beta oscillations and how they relate to motor progression of the disease.",
-  "methods_description": "STN local field potentials were recorded at rest in parkinsonian patients in the off and on medication states, with sampling rates of 5000-10417 Hz depending on the patient. Signals are labelled as the more or less affected STN. The original MATLAB vectors were repackaged into BrainVision float32 format with values unchanged.",
-  "keywords": [
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
-    },
-    {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "Levodopa",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "resting state"
-    }
-  ],
-  "source_hash": "cf666ba2932af564e03e9639c5bcbba87191bd90f02365c6f4aa6656e980de01"
+  "source_hash": "ed45be6d67cdcfa530b7a9a2cef0c7922d920deabf0bf8f92886cdf5305d3de9"
 }
