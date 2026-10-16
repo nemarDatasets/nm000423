@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Resting subthalamic local field potentials in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
-  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa, with one signal per STN. The recordings underlie an analysis separating oscillatory from non-oscillatory beta activity. The oscillatory component was reduced by medication and correlated with the rate of motor progression. The data are repackaged from a Zenodo release into BIDS (BrainVision format).",
-  "methods_description": "STN local field potentials were recorded at rest in patients with Parkinson's disease during off- and on-medication conditions, at sampling rates of 5000-10417 Hz depending on the patient. Signals are labelled as more or less affected STN (MASTN/LASTN). Release float32 vectors were repackaged unchanged into BrainVision files.",
+  "title": "PardoValencia-2024-oscillatory-10.1113/jp284768",
+  "description": "Resting-state subthalamic nucleus (STN) local field potentials recorded from 21 patients with Parkinson's disease, both off and on levodopa, with one signal per STN. The data support an analysis separating oscillatory from non-oscillatory beta activity. In that analysis, oscillatory beta was reduced by medication and its oscillatory component correlated with the rate of motor progression. The recordings are repackaged in BIDS from a Zenodo release.",
+  "methods_description": "Subthalamic local field potentials were recorded at rest in parkinsonian patients during off- and on-medication states. Sampling rates ranged from 5000 to 10417 Hz per patient. Channels correspond to the more and less affected STN. Signals were converted unchanged from MATLAB float32 vectors to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,9 +50,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+      "term": "Parkinson's disease"
+    },
+    {
+      "term": "beta oscillations"
     },
     {
       "term": "Levodopa",
@@ -60,10 +61,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
-      "term": "beta oscillations"
-    },
-    {
-      "term": "deep brain stimulation"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "resting state"
@@ -128,5 +128,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "ed45be6d67cdcfa530b7a9a2cef0c7922d920deabf0bf8f92886cdf5305d3de9"
+  "source_hash": "249ab7d1ef162c892522a9797a6e1e5eccdffdc8ff656fbfa9ff903881418e6a"
 }
