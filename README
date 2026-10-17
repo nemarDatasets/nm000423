@@ -46,3 +46,7 @@ recording dates). No names, dates of recording or hospital identifiers were foun
 ## Ethics
 
 Human recordings. Ethics approval (verbatim from Pardo-Valencia J, UPM PhD thesis oa.upm.es/88964, p.27, same DBS-STN cohort at Hospital Clínico San Carlos as Zenodo 10078352 and article doi:10.1113/JP284768): "All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316)."
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s, 8 subjects): DBS robust SD 0.07-0.47 units.
