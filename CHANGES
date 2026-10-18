@@ -1,2 +1,5 @@
+1.0.1 2026-10-19
+  - Documentation: the stored values are volts at the CED 1401 A/D input after the D360 gain (5/32768 V grid, ±5 V clip); the per-patient gain (10,000 or 100,000) is not derivable from the release, so units stay n/a; README section with the per-patient apparent low-pass and channels.tsv descriptions (fix-20261019).
+
 1.0.0 2026-10-08
   - BIDS conversion of Zenodo doi:10.5281/zenodo.10078352 for NEMAR.

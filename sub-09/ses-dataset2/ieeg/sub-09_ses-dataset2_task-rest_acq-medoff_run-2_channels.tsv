@@ -1,2 +1,2 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-MASTN	DBS	n/a	n/a	n/a	10417.0	n/a	STN	good	n/a	LFP of the more affected STN (one vector per STN in the release; units not stated)
+MASTN	DBS	n/a	n/a	n/a	10417.0	n/a	STN	good	n/a	LFP of the more affected STN (one vector per STN in the release); values = volts at the CED 1401 A/D input after D360 amplification (gain 10,000 or 100,000, not stated per patient); electrode voltage = value / gain; units n/a (see README)

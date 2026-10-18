@@ -50,3 +50,30 @@ Human recordings. Ethics approval (verbatim from Pardo-Valencia J, UPM PhD thesi
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
 Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass, 60 s, 8 subjects): DBS robust SD 0.07-0.47 units.
+
+## What the stored numbers are: volts at the A/D converter (updated 19 Oct 2026)
+
+Units stay `n/a`. The stored values are **volts at the input of the CED 1401plus A/D converter, after the D360 amplifier gain**,
+not voltages at the electrode: every release vector lies on a 5/32768 V grid (16-bit, ±5 V converter; 60 of 75 vectors
+exactly, the other 15 except 1-5 samples at Spike2 edit points) and saturates at exactly -5.0 / +4.99985 V. The first author's
+thesis (Pardo-Valencia 2024, UPM, p.28) states: "filtered (0.5–1,000 Hz/1–3,000 Hz) and amplified (10,000/100,000) with a D360
+amplifier ... and then sampled (5 kHz/10 kHz) using a CED 1401 plus". So electrode voltage = stored value / gain: 1 stored unit
+= 100 µV at gain 10,000, or 10 µV at gain 100,000.
+
+The gain of each patient is not stated and cannot be derived from the release, so no unit is declared. Reading the thesis
+sentence in slash order (5 kHz with x10,000, 10 kHz with x100,000) is not supported by the data (19 Oct 2026, spectra of all 49
+recordings, Job ieeg-f19-units-inv): the low-pass setting does not follow the sampling rate, and the patients with the 3 kHz
+low-pass have the lowest stored 460-490 Hz noise floor (median about 1.1e-6 V²/Hz, against 4.5e-6 for the 10 kHz patients with
+the 1 kHz low-pass and 2.4e-5 for the 5 kHz patients), the opposite of what a 10x higher gain would produce. The authors
+normalised each LFP by its 460-490 Hz power "to eliminate ... differences in gain"; do the same, or keep the gain as an unknown
+factor. Apparent hardware low-pass per patient (frequency where the spectrum falls 10 dB below its 460-490 Hz level; inferred
+from the data, not stated in the release):
+
+| apparent filter / sampling rate | participants |
+|---|---|
+| ≈1 kHz low-pass, 5000 Hz | sub-01, sub-02, sub-03, sub-04, sub-20 |
+| ≈3 kHz low-pass, 10417 Hz (sub-07: 10204 Hz) | sub-05, sub-06, sub-07, sub-08, sub-09, sub-10, sub-11, sub-12, sub-21 |
+| ≈1 kHz low-pass, 10417 Hz | sub-13, sub-14, sub-15, sub-16, sub-17, sub-19 |
+| no low-pass corner below 3.9 kHz, 8333 Hz | sub-18 |
+
+MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6). Here the MNE "volts" are literally A/D-input volts; divide by the gain for electrode volts.
