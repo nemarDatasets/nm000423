@@ -1,5 +1,5 @@
 {
-  "Name": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa (PardoValencia-2024-oscillatory-10.1113/jp284768)",
+  "Name": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -44,5 +44,6 @@
       "Name": "b3w10_convert_stnbeta.py",
       "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.2"
 }

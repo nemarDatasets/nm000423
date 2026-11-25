@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Resting subthalamic LFP in Parkinson's disease, off and on levodopa'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-19
   - Documentation: the stored values are volts at the CED 1401 A/D input after the D360 gain (5/32768 V grid, ±5 V clip); the per-patient gain (10,000 or 100,000) is not derivable from the release, so units stay n/a; README section with the per-patient apparent low-pass and channels.tsv descriptions (fix-20261019).
 
