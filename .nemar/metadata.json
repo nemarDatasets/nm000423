@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa",
-  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa, with one signal per STN. The recordings accompany a study of oscillatory versus non-oscillatory beta activity, which found reduced oscillatory beta on medication and an association between the oscillatory component and the rate of motor progression. Data are repackaged in BIDS from a Zenodo release, with 49 recordings totalling about 1.96 hours.",
-  "methods_description": "STN local field potentials were recorded at rest from patients with Parkinson's disease in off- and on-medication states, with sampling rates of 5000-10417 Hz depending on the patient. Signals from the more and less affected STN were converted to BrainVision float32 with values unchanged. Units, reference montage and hardware filters are not stated in the source release.",
+  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, off and on levodopa, with one signal per STN. The data support analyses separating oscillatory from non-oscillatory beta activity and its relation to medication and motor progression. They are a BIDS repackaging of a Zenodo release, with signals stored as BrainVision float32 files.",
+  "methods_description": "STN local field potentials were recorded at rest in patients with Parkinson's disease while off or on medication. Signals were amplified with a D360 amplifier, filtered, and sampled at 5000-10417 Hz with a CED 1401plus A/D converter. Stored values are volts at the converter input, after amplifier gain. The gain per patient is not stated, so units are given as n/a.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,9 +42,10 @@
   },
   "keywords": [
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "local field potential"
+    },
+    {
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Parkinson Disease",
@@ -57,15 +58,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
       "term": "beta oscillations"
+    },
+    {
+      "term": "deep brain stimulation"
     },
     {
       "term": "resting state"
@@ -130,5 +126,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "8af7a3d65289f3325ef488cfaf340ebd0773becc8ddb74eabea585e0049f30e2"
+  "source_hash": "7bd7d13d50d91c9b26584350d3db9130e97dacc385eada9b304178960852d906"
 }
