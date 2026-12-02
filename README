@@ -9,6 +9,11 @@ rest while off or on medication. [...] oscillatory beta activity is reduced in p
 moderate evidence for absence of modulation of the non-oscillatory component. [...] the oscillatory component of beta
 activity correlated with the rate of motor progression of the disease.
 
+
+## Citation and contact
+
+Jesús Pardo-Valencia, Carla Fernández-García, Fernando Alonso-Frech, Guglielmo Foffani. "Resting subthalamic LFP in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)". https://zenodo.org/records/10078352. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Zenodo: Jesús Pardo-Valencia, Carla Fernández-García, Fernando Alonso-Frech, Guglielmo Foffani. Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset].
   doi:10.5281/zenodo.10078352 (2023-11-07). License CC-BY-4.0.
@@ -77,3 +82,12 @@ from the data, not stated in the release):
 | no low-pass corner below 3.9 kHz, 8333 Hz | sub-18 |
 
 MNE (`mne_bids.read_raw_bids`, `mne.io.read_raw_brainvision`) reads channels whose unit is `n/a` with scale 1 and labels them volts: `raw.get_data()` returns the stored numbers unchanged, but plots, scalings and any µV conversion treat them as volts (a stored 20 is shown as 20 V = 2e7 µV). Factor: stored number = MNE value x 1 (not x 1e6). Here the MNE "volts" are literally A/D-input volts; divide by the gain for electrode volts.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316)..
+
+## At a glance
+
+- 21 participant(s); task(s): rest (conversion is signal-identical; details in Conversion below).

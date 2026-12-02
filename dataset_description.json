@@ -1,5 +1,5 @@
 {
-  "Name": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa",
+  "Name": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -34,7 +34,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.10078352",
+      "DOI": "10.5281/zenodo.10078352",
       "URL": "https://zenodo.org/records/10078352",
       "Version": "Zenodo record 10078352 (published 2023-11-07)"
     }
@@ -45,5 +45,5 @@
       "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
