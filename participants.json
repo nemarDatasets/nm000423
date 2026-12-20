@@ -1,7 +1,4 @@
 {
-  "source_id": {
-    "Description": "Patient number in the release file names (P<number>)"
-  },
   "age": {
     "Description": "Not given in the Zenodo release (see the article)",
     "Units": "year"

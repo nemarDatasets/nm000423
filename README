@@ -45,7 +45,7 @@ conversion.
 
 ## Source inventory and privacy review
 
-The original release is fully unpacked and directly inspectable under `sourcedata/zenodo-10078352/`: `dataset_1/`
+The original release is fully unpacked and directly inspectable under `sourcedata/zenodo-10078352/` (**76** upstream raw source files total): `dataset_1/`
 contains 33 OFF `.mat` files, `dataset_2/` contains 42 OFF/ON `.mat` files (21 OFF and 21 ON), and `README.txt`
 contains the source file nomenclature and sampling-rate table. No ZIP archive is required to inspect the source
 members. The source README contains no recording dates or identifying strings, and all MAT export-date text has been
