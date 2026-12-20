@@ -1,5 +1,5 @@
 {
-  "Name": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
+  "Name": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -42,8 +42,8 @@
   "GeneratedBy": [
     {
       "Name": "b3w10_convert_stnbeta.py",
-      "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/."
+      "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original Zenodo release is preserved unpacked under sourcedata/zenodo-10078352/."
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

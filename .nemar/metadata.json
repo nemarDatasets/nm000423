@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Resting subthalamic LFP in Parkinson's disease, off and on levodopa (Pardo-Valencia et al., 2024)",
+  "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease",
   "description": "Resting-state subthalamic nucleus (STN) local field potentials recorded from 21 patients with Parkinson's disease, off and on levodopa, with one signal per STN. The data were used to separate oscillatory from non-oscillatory beta activity and to relate the oscillatory component to medication state and motor progression. This is a BIDS conversion of a Zenodo release, with signals stored unchanged in BrainVision format.",
   "methods_description": "STN local field potentials were recorded at rest from patients undergoing deep brain stimulation, in off- and on-medication conditions. Signals were filtered and amplified with a D360 amplifier and sampled at 5-10 kHz with a CED 1401plus A/D converter. Sampling rates were 5000-10417 Hz depending on the patient. Signal units are not stated in the source release.",
   "license": "CC-BY-4.0",

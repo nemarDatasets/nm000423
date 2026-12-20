@@ -1,4 +1,12 @@
-1.0.3 2026-12-02
+1.0.4	2026-12-20
+  - Restored the original Zenodo dataset title in dataset_description.json and bumped the dataset version.
+  - Replaced the prior README with verified recording, medication, ethics, source-inventory, channel, sampling-rate,
+    and directory-layout details; documented the unpacked source release and bit-identical dataset-2 OFF deduplication.
+  - Scrubbed MAT export-date header text while preserving all source files and signal arrays.
+  - Removed internal job/path references from code and made temporary MAT extraction use tempfile.
+  - Regenerated the official CC-BY-4.0 LICENSE.
+
+1.0.3	2026-12-02
   - Enrichment: Name "Resting subthalamic LFP in Parkinson's disease, off and on levodopa" -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -6,12 +14,12 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-25
+1.0.2	2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Resting subthalamic LFP in Parkinson's disease, off and on levodopa'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
-1.0.1 2026-10-19
-  - Documentation: the stored values are volts at the CED 1401 A/D input after the D360 gain (5/32768 V grid, ±5 V clip); the per-patient gain (10,000 or 100,000) is not derivable from the release, so units stay n/a; README section with the per-patient apparent low-pass and channels.tsv descriptions (fix-20261019).
+1.0.1	2026-10-19
+  - Documentation: the stored values are volts at the CED 1401 A/D input after the D360 gain (5/32768 V grid, ±5 V clip); the per-patient gain (10,000 or 100,000) is not derivable from the release, so units stay n/a; README section with the per-patient apparent low-pass and channels.tsv descriptions.
 
-1.0.0 2026-10-08
+1.0.0	2026-10-08
   - BIDS conversion of Zenodo doi:10.5281/zenodo.10078352 for NEMAR.

@@ -5,7 +5,7 @@ affected STN); sampling rate per patient from the README table. Values written u
 The two STNs of a patient/dataset/medication are merged into one recording when their lengths are equal (simultaneous
 bilateral recording assumed only then); otherwise each STN is its own run.
 Usage: python b3w10_convert_stnbeta.py <zenodo dir> <bids root>"""
-import glob, json, os, re, shutil, sys, zipfile
+import glob, json, os, re, shutil, sys, tempfile, zipfile
 import numpy as np, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from b3w10_common import write_run, wtsv, wjson, sha256_file, mat_strings, flag_strings
@@ -24,11 +24,14 @@ for z in ("dataset_1.zip", "dataset_2.zip"):
             m = re.fullmatch(r"P(\d+)_(\d)_(OFF|ON)_(MA|LA)STN\.mat", nm)
             assert m, nm
             p, ds, med, side = int(m[1]), int(m[2]), m[3], m[4]
-            tmp = f"/tmp/stnbeta_{nm}"
-            open(tmp, "wb").write(zf.read(nm))
-            mm = sio.loadmat(tmp)
-            priv |= mat_strings(tmp)
-            os.remove(tmp)
+            with tempfile.NamedTemporaryFile(prefix="stnbeta_", suffix=".mat", delete=False) as tf:
+                tmp = tf.name
+                tf.write(zf.read(nm))
+            try:
+                mm = sio.loadmat(tmp)
+                priv |= mat_strings(tmp)
+            finally:
+                os.remove(tmp)
             keys = [k for k in mm if not k.startswith("__")]
             assert keys == [nm[:-4]], keys
             v = np.asarray(mm[keys[0]]).ravel()
