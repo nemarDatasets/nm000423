@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier (sub-01 through sub-21, corresponding to source P1 through P21)"
+  },
   "age": {
     "Description": "Not given in the Zenodo release (see the article)",
     "Units": "year"

@@ -20,9 +20,15 @@ Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (i
   identify the medication state, and all recordings use `task-rest`.
 - `MASTN` and `LASTN` denote the more- and less-affected subthalamic nuclei, respectively. When both STN vectors
   have equal length, they are stored as one two-channel recording; otherwise they remain separate runs.
-- Dataset-2 OFF files that are bit-identical to dataset-1 OFF files are deduplicated in the BIDS recordings and are
-  retained in the unpacked source inventory. The duplicated groups are P1, P2, P4, P9, P13, P15, P20, and P21
-  where the matching STN vectors are documented in `code/conversion_report.json`.
+- Dataset-2 OFF recordings are omitted from BIDS `ses-dataset2` when all dataset-2 OFF `.mat` vectors for that
+  patient are bit-identical to dataset-1 OFF: those **7** skipped groups are `P1`, `P2`, `P4`, `P13`, `P15`, `P20`,
+  and `P21` (`skipped_duplicate_ds2_off` in `code/conversion_report.json`; all `.mat` files remain unpacked in
+  `sourcedata/zenodo-10078352/dataset_2/`). For patients where only one STN matched dataset-1 OFF (`P9` `LASTN`, `P11`
+  `MASTN`, `P12` `LASTN`, `P17` `MASTN`, listed in `identical_ds1_ds2_off`), `ses-dataset2` retains the dataset-2 OFF
+  recordings; consequently, `47` of the `49` BrainVision `.eeg` files have distinct SHA-256 checksums, while
+  `sub-09_ses-dataset2_task-rest_acq-medoff_run-1_ieeg.eeg` (`P9_2_OFF_LASTN.mat`) and
+  `sub-17_ses-dataset2_task-rest_acq-medoff_run-2_ieeg.eeg` (`P17_2_OFF_MASTN.mat`) remain bit-identical to their
+  `ses-dataset1` counterparts.
 
 ## Verified inventory and measurements
 
@@ -81,9 +87,13 @@ sourcedata/
     dataset_2/                 42 OFF/ON .mat files
 sub-01/ ... sub-21/
   ses-dataset1/ and, where present, ses-dataset2/
-    ieeg/                      BrainVision files, channels.tsv, electrodes.tsv, and sidecars
+    ieeg/                      *_ieeg.{vhdr,eeg,vmrk,json}, *_channels.tsv,
+                               *_space-Other_electrodes.tsv, *_space-Other_coordsystem.json
     *_scans.tsv
 ```
 
-The `ses-dataset2` directory is present only for subjects with BIDS recordings in that session. No recordings or
-source members were deleted during curation.
+The `ses-dataset2` directory is present only for subjects with BIDS recordings in that session. All `49`
+BrainVision iEEG recordings and all `76` unpacked source files (`dataset_1/` `33` `.mat`, `dataset_2/` `42` `.mat`,
+and `README.txt`) are present in `HEAD`; the two original upstream `.zip` wrappers (`dataset_1.zip` and
+`dataset_2.zip`, whose members match those `76` unpacked files) were replaced by the unpacked files in an earlier
+revision and remain only in earlier Git history.

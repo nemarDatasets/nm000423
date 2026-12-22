@@ -45,5 +45,5 @@
       "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original Zenodo release is preserved unpacked under sourcedata/zenodo-10078352/."
     }
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }
