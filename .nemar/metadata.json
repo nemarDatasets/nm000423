@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]",
-  "description": "Subthalamic nucleus (STN) local field potentials recorded at rest from 21 patients with Parkinson's disease, including recordings OFF medication and an OFF-ON levodopa protocol. Signals from the more- and less-affected STN are provided in BIDS iEEG format (BrainVision), converted from the original Zenodo release without changing values. The data support analyses of oscillatory versus non-oscillatory beta activity in Parkinson's disease.",
-  "methods_description": "Resting-state STN local field potentials were recorded from patients with Parkinson's disease with sampling rates between 5000 and 10417 Hz. Dataset 1 contains OFF-medication recordings from all patients, and dataset 2 contains an OFF-ON medication protocol. Recordings from the more-affected (MASTN) and less-affected (LASTN) STN are stored as one- or two-channel BrainVision files.",
+  "description": "Resting-state local field potential recordings from the subthalamic nucleus of 21 patients with Parkinson's disease, repackaged in BIDS (iEEG) from a Zenodo release. The data include recordings OFF medication and an OFF-ON levodopa protocol, from the more- and less-affected nuclei, and support analysis of oscillatory versus non-oscillatory beta activity. Values are converted to BrainVision format without alteration.",
+  "methods_description": "Subthalamic nucleus local field potentials were recorded at rest from patients with Parkinson's disease, OFF and ON medication, at sampling rates between 5000 and 10417 Hz. The original MATLAB float32 vectors were converted to BrainVision format with the values unchanged. Recordings are stored as single- or two-channel files for the more- and less-affected STN.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,10 +42,13 @@
   },
   "keywords": [
     {
-      "term": "subthalamic nucleus"
+      "term": "intracranial EEG"
     },
     {
       "term": "local field potential"
+    },
+    {
+      "term": "subthalamic nucleus"
     },
     {
       "term": "beta oscillations"
@@ -56,16 +59,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
       "term": "levodopa"
-    },
-    {
-      "term": "deep brain stimulation"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -129,5 +128,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d2dfdf99532d3d1a7dfc0ae43454403ddc6cd040df6f3f25703a3be8e1eac38d"
+  "source_hash": "cd6a123e832e5cb954a6a74a3dbb0aeb6ff1a3480070e60b15b5dc3b3b8b430e"
 }
