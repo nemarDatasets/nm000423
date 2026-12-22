@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease",
+  "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]",
   "description": "Resting-state subthalamic nucleus (STN) local field potentials recorded from 21 patients with Parkinson's disease, converted to BIDS iEEG with BrainVision format. The data include recordings OFF medication and an OFF-ON levodopa protocol, from the more- and less-affected STN of each patient. The dataset supports analysis of oscillatory versus non-oscillatory beta activity in the parkinsonian basal ganglia.",
   "methods_description": "STN local field potentials were recorded at rest from patients with Parkinson's disease, in an OFF medication session and an OFF-ON medication protocol. Sampling rates ranged from 5000 to 10417 Hz. Original MATLAB float32 vectors were repackaged into BrainVision files without changing values. Recordings total about 1.96 hours across 49 recordings.",
   "license": "CC-BY-4.0",

@@ -1,3 +1,8 @@
+1.0.5	2026-12-22
+  - Matched dataset_description.json Name, README H1, and .nemar/metadata.json title verbatim to the Zenodo DataCite record title.
+  - Renamed conversion scripts in code/ to neutral filenames (bids_common.py, bv_common.py, convert_stnbeta.py), updated GeneratedBy, and scrubbed MAT export timestamps from code/conversion_report.json.
+  - Added .gitattributes and generated derivatives/neuralreport/ signal quality summary on the current revision.
+
 1.0.4	2026-12-20
   - Restored the original Zenodo dataset title in dataset_description.json and bumped the dataset version.
   - Replaced the prior README with verified recording, medication, ethics, source-inventory, channel, sampling-rate,

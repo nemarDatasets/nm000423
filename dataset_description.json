@@ -1,5 +1,5 @@
 {
-  "Name": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease",
+  "Name": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -41,9 +41,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "b3w10_convert_stnbeta.py",
+      "Name": "convert_stnbeta.py",
       "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original Zenodo release is preserved unpacked under sourcedata/zenodo-10078352/."
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

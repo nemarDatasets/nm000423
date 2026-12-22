@@ -1,14 +1,14 @@
-"""d3-zen-stn-beta (Zenodo 10.5281/zenodo.10078352; Pardo-Valencia et al., J Physiol 2024, doi:10.1113/JP284768) -> BIDS-iEEG.
+"""Zenodo STN LFP conversion (Zenodo 10.5281/zenodo.10078352; Pardo-Valencia et al., J Physiol 2024, doi:10.1113/JP284768) -> BIDS-iEEG.
 Source: dataset_1.zip (33 .mat, OFF medication) + dataset_2.zip (42 .mat, OFF and ON medication). Each .mat holds one float32
 vector = the LFP of one STN; README: file name = PATIENT_DATASET_MEDICATION_STN (MASTN = more affected STN, LASTN = less
 affected STN); sampling rate per patient from the README table. Values written unchanged (float32; units not stated -> n/a).
 The two STNs of a patient/dataset/medication are merged into one recording when their lengths are equal (simultaneous
 bilateral recording assumed only then); otherwise each STN is its own run.
-Usage: python b3w10_convert_stnbeta.py <zenodo dir> <bids root>"""
+Usage: python convert_stnbeta.py <zenodo dir> <bids root>"""
 import glob, json, os, re, shutil, sys, tempfile, zipfile
 import numpy as np, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w10_common import write_run, wtsv, wjson, sha256_file, mat_strings, flag_strings
+from bids_common import write_run, wtsv, wjson, sha256_file, mat_strings, flag_strings
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 FS = {1: 5000, 2: 5000, 3: 5000, 4: 5000, 5: 10417, 6: 10417, 7: 10204, 8: 10417, 9: 10417, 10: 10417, 11: 10417, 12: 10417,
@@ -69,7 +69,7 @@ for (p, ds, med), sides in sorted(recs.items()):
             "Manufacturer": "n/a",
         }, ch_extra=[{"description": ("LFP of the more affected STN" if s == "MA" else "LFP of the less affected STN") + " (one vector per STN in the release; units not stated)",
                       "group": "STN"} for s in g],
-            comment=f"b3w10_convert_stnbeta.py: Zenodo 10078352 dataset_{ds}.zip P{p}_{ds}_{med}_<side>STN.mat, float32 values unchanged")
+            comment=f"convert_stnbeta.py: Zenodo 10078352 dataset_{ds}.zip P{p}_{ds}_{med}_<side>STN.mat, float32 values unchanged")
         r.update(sub=sub, ses=ses, med=med, channels=names, stem=stem, source=[f"P{p}_{ds}_{med}_{s}STN.mat" for s in g])
         report["recordings"].append(r)
         scans.setdefault((sub, ses), []).append([f"ieeg/{stem}_ieeg.vhdr", "n/a"])
@@ -87,7 +87,7 @@ for fn in ("dataset_1.zip", "dataset_2.zip", "README.txt"):
     shutil.copy(os.path.join(SRC, fn), os.path.join(SD, fn))
 report["sourcedata_sha256"] = {fn: sha256_file(os.path.join(SD, fn)) for fn in os.listdir(SD)}
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-for fn in (__file__, "b3w10_common.py", "b3w3_common.py"):
+for fn in (__file__, "bids_common.py", "bv_common.py"):
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 json.dump(report, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
 R = report["recordings"]
