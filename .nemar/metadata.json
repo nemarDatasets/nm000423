@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]",
-  "description": "Resting-state local field potential recordings from the subthalamic nucleus of 21 patients with Parkinson's disease, repackaged in BIDS (iEEG) from a Zenodo release. The data include recordings OFF medication and an OFF-ON levodopa protocol, from the more- and less-affected nuclei, and support analysis of oscillatory versus non-oscillatory beta activity. Values are converted to BrainVision format without alteration.",
-  "methods_description": "Subthalamic nucleus local field potentials were recorded at rest from patients with Parkinson's disease, OFF and ON medication, at sampling rates between 5000 and 10417 Hz. The original MATLAB float32 vectors were converted to BrainVision format with the values unchanged. Recordings are stored as single- or two-channel files for the more- and less-affected STN.",
+  "description": "Resting-state local field potential recordings from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, repackaged in BIDS iEEG format with BrainVision files. The release includes recordings OFF medication and an OFF-ON levodopa protocol, for the more- and less-affected STN. The data support analysis of oscillatory versus non-oscillatory beta activity in the parkinsonian basal ganglia.",
+  "methods_description": "Intraoperative/perioperative STN local field potentials were recorded at rest from 21 patients, with sampling rates from 5000 to 10417 Hz. Recordings were made OFF medication (dataset 1) and in an OFF-ON medication protocol (dataset 2). Signals are the original float32 values converted to BrainVision format without changing the values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,7 +42,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
+      "term": "iEEG"
     },
     {
       "term": "local field potential"
@@ -59,12 +59,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "levodopa"
     }
   ],
   "related_identifiers": [
@@ -113,20 +115,18 @@
     "ieeg"
   ],
   "sizes": [
-    "773 MB (174 files)"
+    "547 MB (172 files)"
   ],
   "formats": [
     ".eeg",
     ".html",
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".tsv",
-    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cd6a123e832e5cb954a6a74a3dbb0aeb6ff1a3480070e60b15b5dc3b3b8b430e"
+  "source_hash": "23a80f00ba556b9e94f2b81025383aa469fb82c10f0141b568cd1a7e157ec2eb"
 }
