@@ -1,16 +1,21 @@
 # Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 Subthalamic nucleus (STN) local field potentials recorded at rest from 21 patients with Parkinson's disease. The
 signals are the float32 values from Zenodo record 10078352, converted to BrainVision without changing the values.
 The dataset is licensed CC-BY-4.0.
 
-## Citation, source, and ethics
+## Source
 
-Jesús Pardo-Valencia, Carla Fernández-García, Fernando Alonso-Frech, Guglielmo Foffani. “Oscillatory vs.
-non-oscillatory subthalamic beta activity in Parkinson's disease.” J Physiol (2024), doi:10.1113/JP284768.
-Source dataset: Zenodo 10078352, doi:10.5281/zenodo.10078352, published 2023-11-07.
+- Dataset record: https://zenodo.org/records/10078352 (DOI 10.5281/zenodo.10078352), version 1.0.0, published
+  2023-11-07, CC-BY-4.0.
+- Article: Jesús Pardo-Valencia, Carla Fernández-García, Fernando Alonso-Frech, Guglielmo Foffani. “Oscillatory vs.
+  non-oscillatory subthalamic beta activity in Parkinson's disease.” J Physiol (2024), doi:10.1113/JP284768.
+
+The Zenodo record holds `dataset_1.zip` (33 OFF `.mat` files), `dataset_2.zip` (42 `.mat` files, 21 OFF and 21 ON)
+and `README.txt`. Those original files are not part of this NEMAR copy: `sourcedata/` was removed on 2026-12-25.
+Download them from the Zenodo record if you need them.
+
+## Ethics
 
 All patients gave written informed consent. All procedures were conducted in accordance with the Declaration of
 Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316).
@@ -24,8 +29,7 @@ Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (i
   have equal length, they are stored as one two-channel recording; otherwise they remain separate runs.
 - Dataset-2 OFF recordings are omitted from BIDS `ses-dataset2` when all dataset-2 OFF `.mat` vectors for that
   patient are bit-identical to dataset-1 OFF: those **7** skipped groups are `P1`, `P2`, `P4`, `P13`, `P15`, `P20`,
-  and `P21` (`skipped_duplicate_ds2_off` in `code/conversion_report.json`; all `.mat` files remain unpacked in
-  `sourcedata/zenodo-10078352/dataset_2/`). For patients where only one STN matched dataset-1 OFF (`P9` `LASTN`, `P11`
+  and `P21` (`skipped_duplicate_ds2_off` in `code/conversion_report.json`). For patients where only one STN matched dataset-1 OFF (`P9` `LASTN`, `P11`
   `MASTN`, `P12` `LASTN`, `P17` `MASTN`, listed in `identical_ds1_ds2_off`), `ses-dataset2` retains the dataset-2 OFF
   recordings; consequently, `47` of the `49` BrainVision `.eeg` files have distinct SHA-256 checksums, while
   `sub-09_ses-dataset2_task-rest_acq-medoff_run-1_ieeg.eeg` (`P9_2_OFF_LASTN.mat`) and
@@ -51,14 +55,6 @@ The release does not state physical units, reference montage, or hardware filter
 reference are therefore `n/a`. The BrainVision values are preserved source values, not an inferred electrode-unit
 conversion.
 
-## Source inventory and privacy review
-
-The original release is fully unpacked and directly inspectable under `sourcedata/zenodo-10078352/` (**76** upstream raw source files total): `dataset_1/`
-contains 33 OFF `.mat` files, `dataset_2/` contains 42 OFF/ON `.mat` files (21 OFF and 21 ON), and `README.txt`
-contains the source file nomenclature and sampling-rate table. No ZIP archive is required to inspect the source
-members. The source README contains no recording dates or identifying strings, and all MAT export-date text has been
-removed from the MAT headers; the signal arrays and filenames remain unchanged.
-
 ## Directory layout
 
 ```text
@@ -82,11 +78,6 @@ code/
   bv_common.py
   convert_stnbeta.py
   conversion_report.json
-sourcedata/
-  zenodo-10078352/
-    README.txt
-    dataset_1/                 33 OFF .mat files
-    dataset_2/                 42 OFF/ON .mat files
 sub-01/ ... sub-21/
   ses-dataset1/ and, where present, ses-dataset2/
     ieeg/                      *_ieeg.{vhdr,eeg,vmrk,json}, *_channels.tsv,
@@ -94,8 +85,4 @@ sub-01/ ... sub-21/
     *_scans.tsv
 ```
 
-The `ses-dataset2` directory is present only for subjects with BIDS recordings in that session. All `49`
-BrainVision iEEG recordings and all `76` unpacked source files (`dataset_1/` `33` `.mat`, `dataset_2/` `42` `.mat`,
-and `README.txt`) are present in `HEAD`; the two original upstream `.zip` wrappers (`dataset_1.zip` and
-`dataset_2.zip`, whose members match those `76` unpacked files) were replaced by the unpacked files in an earlier
-revision and remain only in earlier Git history.
+The `ses-dataset2` directory is present only for subjects with BIDS recordings in that session.

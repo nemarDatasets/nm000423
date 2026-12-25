@@ -36,14 +36,14 @@
     {
       "DOI": "10.5281/zenodo.10078352",
       "URL": "https://zenodo.org/records/10078352",
-      "Version": "Zenodo record 10078352 (published 2023-11-07)"
+      "Version": "1.0.0"
     }
   ],
   "GeneratedBy": [
     {
       "Name": "convert_stnbeta.py",
-      "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original Zenodo release is preserved unpacked under sourcedata/zenodo-10078352/."
+      "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original MATLAB files are available from the Zenodo record and are not included here."
     }
   ],
-  "Version": "1.0.6"
+  "Version": "1.0.7"
 }

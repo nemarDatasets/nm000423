@@ -1,3 +1,9 @@
+1.0.7	2026-12-25
+  - Updated README and GeneratedBy to match the current file tree after the removal of sourcedata/; the original files are available from Zenodo record 10078352.
+  - Added separate Source and Ethics sections to the README.
+  - Set SourceDatasets Version to the Zenodo record version, 1.0.0.
+  - No recording, channel or event file changed.
+
 1.0.6	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Added missing participant_id column definition to participants.json.
