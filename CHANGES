@@ -1,4 +1,5 @@
 1.0.6	2026-12-22
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Added missing participant_id column definition to participants.json.
   - Corrected README dataset-2 OFF deduplication details (7 skipped groups vs retained sub-09/sub-17 bit-identical .eeg runs; 47 unique .eeg checksums across 49 recordings), listed *_space-Other_electrodes.tsv and *_space-Other_coordsystem.json in Directory layout, and clarified that dataset_1.zip/dataset_2.zip were unpacked into the 76 retained sourcedata files.
   - Refreshed derivatives/neuralreport/ on the updated revision.

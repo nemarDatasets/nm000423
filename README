@@ -1,5 +1,7 @@
 # Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 Subthalamic nucleus (STN) local field potentials recorded at rest from 21 patients with Parkinson's disease. The
 signals are the float32 values from Zenodo record 10078352, converted to BrainVision without changing the values.
 The dataset is licensed CC-BY-4.0.
