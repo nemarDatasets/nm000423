@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease [Dataset]",
-  "description": "Resting-state local field potentials recorded from the subthalamic nucleus of 21 patients with Parkinson's disease, repackaged in BIDS iEEG format with BrainVision files. Dataset 1 contains recordings OFF medication, and dataset 2 contains an OFF-ON levodopa protocol. Recordings from the more- and less-affected nuclei support comparison of oscillatory and non-oscillatory beta activity.",
-  "methods_description": "Subthalamic local field potentials were recorded at rest from patients with Parkinson's disease, in OFF and ON medication states. Sampling rates ranged from 5000 to 10417 Hz. Each recording has one or two DBS channels, from the more-affected (MASTN) and less-affected (LASTN) nuclei. Original MATLAB float32 vectors were converted to BrainVision format without changing the values.",
+  "description": "Resting-state local field potentials recorded from the subthalamic nucleus (STN) of 21 patients with Parkinson's disease, in OFF and ON levodopa medication states. Signals from the original Zenodo release are repackaged in BIDS iEEG format with BrainVision files, values unchanged. The data support the study of oscillatory versus non-oscillatory beta activity in the parkinsonian basal ganglia.",
+  "methods_description": "STN local field potentials were recorded at rest from the more- and less-affected STN of patients with Parkinson's disease. Dataset 1 contains OFF medication recordings. Dataset 2 contains an OFF-ON medication protocol. Sampling rates range from 5000 to 10417 Hz, with 1 or 2 DBS channels per recording. Original MATLAB float32 vectors were converted to BrainVision without changing the values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,12 +42,7 @@
   },
   "keywords": [
     {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "local field potential"
@@ -65,6 +60,9 @@
     },
     {
       "term": "deep brain stimulation"
+    },
+    {
+      "term": "intracranial EEG"
     }
   ],
   "related_identifiers": [
@@ -126,5 +124,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7aa83f23d98381e8d183450a54d0ddb021f0a2f7f1fdababa33832a1f2edc18c"
+  "source_hash": "88b0ad75f4daee9e0f3093b7b427794064bcc76602b1f1184b1aa310f3fc3742"
 }
