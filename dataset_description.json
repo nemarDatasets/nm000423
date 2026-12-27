@@ -4,21 +4,21 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Jesús Pardo-Valencia",
-    "Carla Fernández-García",
+    "Jes\u00fas Pardo-Valencia",
+    "Carla Fern\u00e1ndez-Garc\u00eda",
     "Fernando Alonso-Frech",
     "Guglielmo Foffani"
   ],
   "Funding": [
     "la Caixa Foundation LCF/PR/HR20/52400012",
     "Comunidad de Madrid PEJ-2018-AI/BMD-11787",
-    "Ministerio de Ciencia e Innovación (MCIN) PID2021-128623OB-I00",
+    "Ministerio de Ciencia e Innovaci\u00f3n (MCIN) PID2021-128623OB-I00",
     "The Michael J. Fox Foundation 9205"
   ],
   "EthicsApprovals": [
-    "All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Clínico San Carlos (internal code 13/316)."
+    "All patients gave written informed consent, and all procedures were conducted in accordance with the Declaration of Helsinki and approved by the Ethics Committee at Hospital Cl\u00ednico San Carlos (internal code 13/316)."
   ],
-  "HowToAcknowledge": "Cite Pardo-Valencia J, Fernández-García C, Alonso-Frech F, Foffani G (2024) Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease. J Physiol, doi:10.1113/JP284768; and the Zenodo dataset doi:10.5281/zenodo.10078352.",
+  "HowToAcknowledge": "Cite Pardo-Valencia J, Fern\u00e1ndez-Garc\u00eda C, Alonso-Frech F, Foffani G (2024) Oscillatory vs. non-oscillatory subthalamic beta activity in Parkinson's disease. J Physiol, doi:10.1113/JP284768; and the Zenodo dataset doi:10.5281/zenodo.10078352.",
   "ReferencesAndLinks": [
     "https://doi.org/10.1113/JP284768",
     "https://doi.org/10.5281/zenodo.10078352"
@@ -45,5 +45,5 @@
       "Description": "Repackaging of the per-STN MATLAB vectors into BrainVision float32 (values unchanged). Code in code/. The original MATLAB files are available from the Zenodo record and are not included here."
     }
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.8"
 }

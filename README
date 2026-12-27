@@ -86,3 +86,7 @@ sub-01/ ... sub-21/
 ```
 
 The `ses-dataset2` directory is present only for subjects with BIDS recordings in that session.
+
+## Units and scaling
+
+Stored iEEG values represent volts at the A/D input after amplifier gain, with the known grid/clipping range preserved and unknown per-patient amplifier gain.

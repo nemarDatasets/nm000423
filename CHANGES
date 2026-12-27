@@ -1,3 +1,5 @@
+1.0.8	2026-12-27
+	- Restored brief Units and scaling section in README matching 1.0.1 entry (volts at A/D input after amplifier gain, unknown per-patient gain).
 1.0.7	2026-12-25
   - Updated README and GeneratedBy to match the current file tree after the removal of sourcedata/; the original files are available from Zenodo record 10078352.
   - Added separate Source and Ethics sections to the README.
